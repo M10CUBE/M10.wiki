@@ -27,13 +27,13 @@ Of course to get an idea of what a M10-CUBE looks like we will introduce you our
 The team is now preparing
 – AIO module.  That is 10V analog input and output
 - SNS module. That is a sensor board capable of monitoring the air for pollution
+- Multi MPU board. STM32, ESP32, ESP8266
 - Ideas are keep coming and not necessary all are going to the drawing board but we have fun
 
 Conversation is tacking place in slack M10 workspace www.m10-talk.slack.gr
 If you have skills in electronics, mechanics, in 3D design, in automation engineering or in any way you think you can am braze and contribute to the M10 idea please come and join us.
 
 All about M10-CUBE ecosystem must must be open source without any limits.
-
 
 M10-CUBE ecosystem
 

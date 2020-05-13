@@ -119,7 +119,7 @@ APPLICATIONS  for M10-CUBE ecosystem
 - Industrial IoT applications
 - Drone controller
 - Greenhouse controller
-- Bulglar alarm controller
+- Burglar alarm controller
 - NAS or a set top box for your TV
 
 Of course there are limits like everything in life but you can build almost everything. Have the idea and make the board. The new PCB will be will be part of the M10-CUBE family and will be used from everybody.

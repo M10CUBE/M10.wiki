@@ -1,5 +1,5 @@
 M10  ROAD MAP V1.1 (grammatical and syntactical corrections mostly)
-13/05/20 20
+13/05/20 20.<br>
 Some history as a preface.
 
 Despite the fact that we started M10 as a modular PLC system withing a cube of 10x10x10 cm soon realized that in a broader sense, everything is a Programmable Logic Controller. Every microControler Programed Logically to help us in everyday life.

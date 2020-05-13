@@ -32,21 +32,21 @@ The team is now preparing
 Conversation is tacking place in slack M10 workspace www.m10-talk.slack.gr
 If you have skills in electronics, mechanics, in 3D design, in automation engineering or in any way you think you can am braze and contribute to the M10 idea please come and join us.
 
-All about M10 PACK ecosystem must must be open source without any limits.
+All about M10-CUBE ecosystem must must be open source without any limits.
 
 
-M10 PACK ecosystem
+M10-CUBE ecosystem
 
-M10 PACK must obey some very strict rules that actually consist of the one general rule of M10 ecosystem and that is:
+The design must not violate the rule of M10-CUBE:
 - External enclosure (PACK ) maximum dimensions X = 10cm, Y = 10cm, Z = Up to 10cm .  Electronics inside must be powered by 24 DC or 220 AC from main supply.
 
 Some sub rules must also apply
 
 -Z dimension depends on number of UNITS . 
 
--within PACK only interconnection bus between modules must exist and UNITS designed for the specific PACK can be interchanged between PACKS sharing the same bus.
+-within the CUBE only interconnection bus between modules must exist and UNITS designed for the specific PACK can be interchanged between CUBEs sharing the same bus.
 - All UNITS belonging to the same PACK model must share the shame mechanical specs for interconnection.
--one PACK can be connected with almost any number of other PACKs by CAN BUS, WiFi, Ethernet 
+-one PACK can be connected with almost any number of other CUBEs by CAN BUS, WiFi, Ethernet 
 Bluetooth, or the the upcoming standard by Amazon, Apple, Google, and the ZigBee Alliance 
 - Out of the box as industry dictates CAN BUS is the best candidate and very easy utilized by using readily available software libraries and hardware
 
@@ -70,11 +70,10 @@ That is the real hardware . A container following the M10-CUBE specification. Ce
 To be more specific one can start of building a M10-CUBE PLC using Raspberry Pi 40 pin bus connector. That is the one we choose to try first. Another can start its own M10-CUBE hardware design as long as the m10-CUBE rule is not violated. Of course you are free to do whatever you like and violate M10-CUBE rule but that is not called M10_CUBE. This is only for not loosing track and confuse users. No licensing involved as we decided everything is free and open source.
 That particular M10 -CUBE, lets say M10-CUBE-R will have specific specifications applicable to M10-CUBE-R PLC.
 All UNITS must be able to communicate and work properly within M10-R PLC
-One can start his own M10-X PACK by not violating the low of M10-CUBE-R PLC 
-  
-Within this limited dimension we must pack as more PLC (electronics) power we.
+One can start his own M10-CUBE by not violating the low of M10-CUBE 
+Within this limited dimension we must pack as more PLC (electronics) power we can.
 
-5 UNITS of 20mm each on width (z axis) can make a really powerful M10-CUBE PLC.
+5xUNITS of 20mm each on width (z axis) can make a really powerful M10-CUBE PLC.
 CPU can be on one module but that is not limited. Some I/O modules may contain a CPU. In fact there is not strict limit on where the CPU can be located on the system. 
 A user can build his M10-CUBE PLC and put CPU in any Unit
 
